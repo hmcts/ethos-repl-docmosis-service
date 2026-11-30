@@ -274,7 +274,7 @@ ext {
     springCloudVersion = '2025.1.3'
 }
 
-ext["rest-assured.version"] = '5.1.0'
+ext["rest-assured.version"] = '6.3.0'
 ext['jackson-bom.version'] = '2.22.1'
 
 dependencyManagement {
@@ -342,6 +342,10 @@ configurations.configureEach {
         // Upgrade Tomcat 11 embed artifacts beyond Boot 4.0.8's 11.0.24 to patch Tomcat CVEs
         if (details.requested.group == "org.apache.tomcat.embed") {
             details.useVersion("11.0.29")
+        }
+        // RestAssured 5.x is incompatible with Boot 4's Groovy 5.0; align all rest-assured modules on 6.3.0
+        if (details.requested.group == "io.rest-assured") {
+            details.useVersion("6.3.0")
         }
     }
     resolutionStrategy.force(
