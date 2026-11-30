@@ -53,11 +53,13 @@ flyway {
     password = System.getenv('FLYWAY_PASSWORD') ?: 'ethos'
     baselineOnMigrate = true
     baselineVersion = '000'
+    configurations = ['runtimeClasspath']
 }
 
 task migratePostgresDatabase(type: org.flywaydb.gradle.task.FlywayMigrateTask) {
     baselineOnMigrate = true
     baselineVersion = '000'
+    configurations = ['runtimeClasspath']
     if (project.hasProperty('dburl')) {
         url = "jdbc:postgresql://${dburl}"
     }
