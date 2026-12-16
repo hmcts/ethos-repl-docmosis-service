@@ -57,7 +57,7 @@ public interface UpdateCaseQueueRepository extends JpaRepository<UpdateCaseQueue
            + "m.lockedUntil = NULL, "
            + "m.processedAt = CASE "
            + "WHEN :status = uk.gov.hmcts.ethos.replacement.docmosis.domain.messagequeue.QueueMessageStatus.FAILED "
-           + "THEN :processedAt ELSE NULL END "
+           + "THEN CAST(:processedAt AS LocalDateTime) ELSE CAST(NULL AS LocalDateTime) END "
            + "WHERE m.messageId = :messageId")
     void markAsFailed(@Param("messageId") String messageId,
                       @Param("errorMessage") String errorMessage,
@@ -78,7 +78,7 @@ public interface UpdateCaseQueueRepository extends JpaRepository<UpdateCaseQueue
            + "m.lockedUntil = NULL, "
            + "m.processedAt = CASE "
            + "WHEN (m.retryCount + 1) >= :maxRetries "
-           + "THEN :processedAt ELSE NULL END "
+           + "THEN CAST(:processedAt AS LocalDateTime) ELSE CAST(NULL AS LocalDateTime) END "
            + "WHERE m.messageId = :messageId")
     int incrementRetryAndMarkFailureIfMax(@Param("messageId") String messageId,
                                           @Param("errorMessage") String errorMessage,
