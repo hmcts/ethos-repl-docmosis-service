@@ -137,13 +137,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@cucumber/messages@npm:32.3.1":
-  version: 32.3.1
-  resolution: "@cucumber/messages@npm:32.3.1"
-  dependencies:
-    class-transformer: 0.5.1
-    reflect-metadata: 0.2.2
-  checksum: f77802a98ced633a7fcf69e4f4c04fdf70236d5e1136d29c73f41c5c51e6fc4a65290530d2db0ee05b0207f78e8b2465402949c8788fecc0334433c4c5fa5378
+"@cucumber/messages@npm:35.0.0":
+  version: 35.0.0
+  resolution: "@cucumber/messages@npm:35.0.0"
+  checksum: 2b315da84fddb5c43c2c4d495714a84b4c1686c5d0a5d2d0117b7b095a6eecec83e3ba9cdb7d41229c96ca5750be616030e5b9df21f8c73bee3d5da549bbfc8c
   languageName: node
   linkType: hard
 
@@ -1847,14 +1844,14 @@ __metadata:
   linkType: hard
 
 "codeceptjs@npm:^4.0.0":
-  version: 4.2.6
-  resolution: "codeceptjs@npm:4.2.6"
+  version: 4.2.12
+  resolution: "codeceptjs@npm:4.2.12"
   dependencies:
     "@codeceptjs/configure": ^4.0.0-beta.4
     "@codeceptjs/helper": 2.0.4
     "@cucumber/cucumber-expressions": 18
     "@cucumber/gherkin": 38.0.0
-    "@cucumber/messages": 32.3.1
+    "@cucumber/messages": 35.0.0
     "@jridgewell/trace-mapping": ^0.3.31
     "@modelcontextprotocol/sdk": ^1.26.0
     "@xmldom/xmldom": ^0.9.12
@@ -1866,23 +1863,25 @@ __metadata:
     cheerio: ^1.0.0
     chokidar: ^5.0.0
     commander: 15.0.0
-    cross-spawn: 7.0.6
+    cross-spawn: 7.1.2
     css-to-xpath: 0.1.0
     csstoxpath: 1.6.0
     envinfo: 7.21.0
     escape-string-regexp: 4.0.0
     figures: 3.2.0
     fn-args: 4.0.0
-    fs-extra: 11.3.3
+    fs-extra: 11.4.1
     fuse.js: ^7.0.0
     glob: ">=9.0.0 <14"
     html-minifier-terser: 7.2.0
     inquirer: ^8.2.7
     invisi-data: ^1.0.0
     js-beautify: 1.15.4
+    js-yaml: ^4.1.1
     lodash.clonedeep: 4.5.0
     lodash.merge: 4.6.2
     lodash.shuffle: 4.2.0
+    minimatch: ^10.2.2
     mkdirp: 3.0.1
     mocha: ^12.0.3
     monocart-coverage-reports: 2.12.12
@@ -1895,7 +1894,7 @@ __metadata:
     sprintf-js: 1.1.3
     uuid: 11.1.0
     ws: ^8.21.2
-    xpath: 0.0.34
+    xpath: 0.1.0
     zod: ^4.1.11
   peerDependencies:
     tsx: ^4.0.0
@@ -1906,7 +1905,7 @@ __metadata:
     codeceptjs: bin/codecept.js
     codeceptjs-mcp: bin/mcp-server.js
     codeceptq: bin/codeceptq.js
-  checksum: c87ddab56369f95d43dc6b5f9935e430522e1141b46dbed545b8d42fb7a1bf055796343f9b2ff864e141d57fd66f500930fddf8638bcabbb40cdd91954ab5593
+  checksum: ba9e7f039d179777069550084f33ae70ce3f4ea49532522a9250e049b3ecd95b53c7e6deb1d34189e2095979fc4ea3d6f38732bae714053a69847e7273aa4a9f
   languageName: node
   linkType: hard
 
@@ -3562,14 +3561,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fs-extra@npm:11.3.3":
-  version: 11.3.3
-  resolution: "fs-extra@npm:11.3.3"
+"fs-extra@npm:11.4.1":
+  version: 11.4.1
+  resolution: "fs-extra@npm:11.4.1"
   dependencies:
     graceful-fs: ^4.2.0
     jsonfile: ^6.0.1
     universalify: ^2.0.0
-  checksum: fb2acabbd1e04bcaca90eadfe98e6ffba1523b8009afbb9f4c0aae5efbca0bd0bf6c9a6831df5af5aaacb98d3e499898be848fb0c03d31ae7b9d1b053e81c151
+  checksum: fa01cdefc9478e8255038beb70a0e723ea18bd9d310dbda28860f5d70488a5df31f42d095a571ee2010cbc385fda0b96b72d1b70cf58104d982d52dbc20514cf
   languageName: node
   linkType: hard
 
@@ -4579,6 +4578,17 @@ __metadata:
   bin:
     js-yaml: bin/js-yaml.js
   checksum: c7830dfd456c3ef2c6e355cc5a92e6700ceafa1d14bba54497b34a99f0376cecbb3e9ac14d3e5849b426d5a5140709a66237a8c991c675431271c4ce5504151a
+  languageName: node
+  linkType: hard
+
+"js-yaml@npm:^4.1.1":
+  version: 4.3.3
+  resolution: "js-yaml@npm:4.3.3"
+  dependencies:
+    argparse: ^2.0.1
+  bin:
+    js-yaml: bin/js-yaml.js
+  checksum: 0b6f059966c6b003f6d70ffcf8c08b73b7de40881ee80a9c75fa1a1629d48a808bb33ef3caf37070223a970bfdbb6c7d2f19b031b9e4e775357cd35f54b5d845
   languageName: node
   linkType: hard
 
@@ -8168,10 +8178,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"xpath@npm:0.0.34":
-  version: 0.0.34
-  resolution: "xpath@npm:0.0.34"
-  checksum: c10ae2b7be442460462e80a9ef79ca1c9b529abcf696ec3859cddd5a52b64b7e55a54c2c5352ac9c5d195939e2b3aefe708a7428780d7ec0ae7565257ab2a224
+"xpath@npm:0.1.0":
+  version: 0.1.0
+  resolution: "xpath@npm:0.1.0"
+  checksum: 90096fe86c6ccd19dd8b4b7e39cbd26d2fad2cd956323da139e1ec6f939b33ac7578b0447dde2bc53f99fa22db5244410b33323dd57328d046bb27e7348d7783
   languageName: node
   linkType: hard
 
